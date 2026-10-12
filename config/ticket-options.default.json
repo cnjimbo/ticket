@@ -36,6 +36,12 @@
     {
       "des": "中国AWS infra support",
       "queue": "GBL-CHINA HOSTING OPS SUPPORT"
+    },
+    {
+      "des": "CHN-GRV SUPPORT L2",
+      "queue": "CHN-GRV SUPPORT L2"
     }
+
+    
   ]
 }
